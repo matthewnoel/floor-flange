@@ -72,3 +72,7 @@ Neither the fit nor the strength has been tested on a printed part yet.
 uv pip install -r requirements-dev.txt
 .venv/bin/black *.py
 ```
+
+## License
+
+[MIT](LICENSE). Use, change, print and sell it freely.
