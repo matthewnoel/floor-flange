@@ -8,7 +8,7 @@ around, and still lifts straight off.
 ![The flange from above, below, the front and the top](images/floor-flange.png)
 
 The tube diameter, socket length, screw holes and every other size are CLI flags.
-The defaults suit a 1.25" tube and #8 flat-head wood screws.
+The defaults suit a tube 1" across the outside and #8 flat-head wood screws.
 
 A single-file `build123d` CLI that generates printable STLs. Scaffolded by
 [Partwright](https://github.com/matthewnoel/partwright).
@@ -27,7 +27,7 @@ uv pip install -r requirements.txt
 Measure your tube's outside diameter, then:
 
 ```sh
-.venv/bin/python generate.py --tube-od 1.25in
+.venv/bin/python generate.py --tube-od 1in
 ```
 
 This writes `floor-flange.stl`. Lengths are in millimeters, or in inches with an
@@ -35,7 +35,7 @@ This writes `floor-flange.stl`. Lengths are in millimeters, or in inches with an
 
 | Flag | Default | |
 |---|---|---|
-| `--tube-od` | 1.25in | Outside diameter of the tube |
+| `--tube-od` | 1in | Outside diameter of the tube |
 | `--tube-gap` | 0.4 | Clearance around the tube, per side |
 | `--socket-length` | 60 | How far the tube slides in |
 | `--socket-wall` | 5 | Wall thickness of the socket |
@@ -51,7 +51,7 @@ Add `--check` to test the geometry at those sizes without writing a file.
 ## Printing
 
 Print it flat side down, without supports. Use about 4 walls and 40% infill, which
-takes about 72 g of PLA at the default size. Print one and try it on a tube
+takes about 61 g of PLA at the default size. Print one and try it on a tube
 before you print the rest.
 
 ## Mounting
