@@ -31,7 +31,7 @@ from build123d import (
 # === Part geometry ==========================================================
 IN = 25.4
 
-TUBE_OD_MM = 1.25 * IN  # outside diameter of the tube; measure yours
+TUBE_OD_MM = 1.0 * IN  # actual outside diameter of the tube; measure yours
 TUBE_GAP_MM = 0.4  # clearance around the tube, per side
 SOCKET_LENGTH_MM = 60.0  # how far the tube slides in
 SOCKET_WALL_MM = 5.0

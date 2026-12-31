@@ -8,8 +8,8 @@ The top can still be lifted straight off, which is intended.
 ## Constraints
 
 - Prints in PLA, flat face down, without supports.
-- Every size is adjustable, because neither the tube nor the screws had been
-  measured when this was designed.
+- Every size is adjustable, because the screws and the bare tube length were not
+  known when this was designed.
 - The socket is much longer than on a normal floor flange.
 - It must suit a hollow-core tabletop, so the tube's load is spread over the
   whole flange.
@@ -18,7 +18,7 @@ The top can still be lifted straight off, which is intended.
 
 | Flag | Default | Meaning |
 |---|---|---|
-| `--tube-od` | 1.25in | Tube outside diameter. **Assumed, not measured** |
+| `--tube-od` | 1in | Actual tube outside diameter, not a nominal pipe size |
 | `--tube-gap` | 0.4 mm | Clearance around the tube, per side |
 | `--socket-length` | 60 mm | How far the tube slides in |
 | `--socket-wall` | 5 mm | Socket wall thickness |
@@ -34,6 +34,6 @@ the rim grows by itself for large screw heads.
 
 ## Open questions
 
-- The tube's real outside diameter, and how much bare tube there is at its top.
+- How much bare tube there is at its top, which limits the socket length.
 - Which screws. They must be shorter than the plate plus the tabletop.
 - The fit and strength have not been checked on a printed part.
